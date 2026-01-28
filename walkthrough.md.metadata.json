@@ -1,0 +1,5 @@
+{
+  "artifactType": "ARTIFACT_TYPE_WALKTHROUGH",
+  "summary": "Walkthrough for the Real-time Thai ASR GUI application. Explains how to run the app, usage instructions, and implementation details (CustomTkinter GUI, Typhoon ASR model, Fallback mechanism).",
+  "updatedAt": "2026-01-28T04:37:06.425737900Z"
+}

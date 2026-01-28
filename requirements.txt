@@ -1,0 +1,8 @@
+typhoon-asr
+pyaudio
+customtkinter
+numpy
+sounddevice
+librosa
+soundfile
+lhotse
